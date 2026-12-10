@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="APEX ClinicOps - Independent healthcare technology development.">
+    <meta name="referrer" content="no-referrer">
+    <title>APEX ClinicOps</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, sans-serif;
+            background: #0b1625;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 6%;
+            border-bottom: 1px solid #233347;
+        }
+
+        header strong { font-size: 22px; }
+        header span { color: #2dd4bf; }
+        header small { color: #94a3b8; }
+
+        main {
+            flex: 1;
+            display: grid;
+            place-items: center;
+            padding: 64px 24px;
+            text-align: center;
+            background: radial-gradient(
+                ellipse at center,
+                #19354a,
+                #0b1625 75%
+            );
+        }
+
+        .content { max-width: 720px; }
+
+        .logo {
+            width: 130px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 7vw, 68px);
+            letter-spacing: -2px;
+            margin: 0 0 12px;
+        }
+
+        h2 {
+            color: #2dd4bf;
+            font-weight: 500;
+            font-size: clamp(19px, 4vw, 28px);
+            margin: 0 0 18px;
+        }
+
+        .values {
+            color: #94a3b8;
+            line-height: 1.8;
+        }
+
+        .description {
+            color: #cbd5e1;
+            line-height: 1.7;
+            margin: 32px auto;
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 22px;
+            border: 1px solid #334155;
+            border-radius: 30px;
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            background: #2dd4bf;
+            border-radius: 50%;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px;
+            border-top: 1px solid #233347;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 500px) {
+            header small { display: none; }
+            header { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <strong>APEX <span>ClinicOps</span></strong>
+        <small>Healthcare Technology</small>
+    </header>
+
+    <main>
+        <section class="content">
+            <svg class="logo" viewBox="0 0 140 95"
+                 role="img" aria-label="APEX logo">
+                <path d="M70 5 L135 90 H101 L70 45
+                         L39 90 H5 Z" fill="#2dd4bf"/>
+                <path d="M70 62 L91 90 H49 Z"
+                      fill="#ffffff"/>
+            </svg>
+
+            <h1>APEX ClinicOps</h1>
+            <h2>Elevating Clinical Operations</h2>
+
+            <p class="values">
+                Automation &middot; Precision &middot;
+                Efficiency &middot; Excellence
+            </p>
+
+            <p class="description">
+                Independent healthcare technology
+                development focused on improving
+                clinical operations.
+                <br><br>
+                Currently in development and evaluation.
+                Not yet available for clinical production use.
+            </p>
+
+            <div class="status">
+                <span class="dot"></span>
+                Currently under development
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 APEX ClinicOps. All rights reserved.
+    </footer>
+</body>
+</html>
